@@ -1,1 +1,4 @@
-Welcome to the HIDPi wiki!
+### Pages
+- [[Install|Install-Methods]]
+
+- [[Library Usage|Library-Usage]]
