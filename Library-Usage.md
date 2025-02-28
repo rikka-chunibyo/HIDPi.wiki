@@ -11,14 +11,14 @@ Coming soon
 ## **Functions**
 
 ### `send_key(*keys)`
-Sends one or more key presses to the HID device. Can accept modifier keys and regular key codes.
+Sends one or more key presses to the HID device. Can accept modifier keys and regular key codes. The limit is 6 keys and the modifier field.
 
 #### Example:
 ```python
 send_key(KEY_LEFT_SHIFT, KEY_A)  # Sends Shift + 'A'
 send_key(KEY_LEFT_CTRL, KEY_C)   # Sends Ctrl + 'C'
-send_key(KEY_LEFT_CTRL, KEY_A, KEY_C)   # Sends Ctrl + 'A' + 'C' (can do up to 6 keys + modifiers)
-send_key(KEY_LEFT_CTRL | KEY_LEFT_ALT, KEY_A, KEY_C)   # Sends Ctrl + Alt + 'A' + 'C'
+send_key(KEY_LEFT_CTRL, KEY_A, KEY_C)   # Sends Ctrl + 'A' + 'C'
+send_key(KEY_LEFT_CTRL | KEY_LEFT_SHIFT, KEY_A, KEY_C)   # Sends Ctrl + Shift + 'A' + 'C'
 ```
 
 ### `send_text(text)`
@@ -65,7 +65,7 @@ send_escape()  # Sends the Escape key
 
 ## **Example Usage**
 
-Here's an example script that sends text and media keys:
+Here's an example script that sends text and keys:
 
 ```python
 from hidpi import *
@@ -75,9 +75,6 @@ send_text("Hello, this is a test!")
 
 # Press Shift + a
 send_key(KEY_LEFT_SHIFT, KEY_A)
-
-# Press Play media key
-send_key(KEY_MEDIA_PLAY)
 
 # Send Enter key
 send_enter()
@@ -166,7 +163,7 @@ KEY_SLASH = 0x38
 KEY_GRAVE = 0x35
 ```
 
-### **Media Keys**
+### **Media Keys -- PENDING FIXES**
 Media keys are used for controlling media playback (e.g., play/pause, volume up/down).
 
 ```plain
@@ -183,7 +180,7 @@ KEY_MEDIA_MUTE = 0xEB
 ```
 
 ### **Key Mappings Dictionary**
-The `KEY_MAPPINGS` dictionary is a convenient way to access keycodes for common characters.
+The `KEY_MAPPINGS` dictionary is a convenient way to access keycodes for common characters. It is also used in the `send_text` function.
 
 ```plain
 KEY_MAPPINGS = {
