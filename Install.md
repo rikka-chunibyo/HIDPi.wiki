@@ -14,8 +14,6 @@ sudo python3 HIDPi_Setup.py
 It will reboot itself, and that's all! Take a look at [[Usage]] for an example on how to use HIDPi
 
 ### Troubleshooting
-If the install fails for whatever reason you can try installing it by following the AI-generated guide [HIDPi_Setup.md](markdowns/HIDPi_Setup.md).
-
 If `/dev/hidg0` doesn't exist, make sure to check under different numbers. If it still doesn't exist, more likely than not, something went wrong with the service, check the logs with this
 ```sh
 journalctl -xeu HIDPi
