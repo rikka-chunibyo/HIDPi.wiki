@@ -2,3 +2,5 @@
 - [[Install]]
 
 - [[Library Usage]]
+
+- [[Manual Usage]]
