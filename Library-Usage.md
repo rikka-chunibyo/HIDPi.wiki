@@ -1,12 +1,87 @@
 # **HIDPi - Python HID Keyboard Library**
 
-HIDPi is a simple Python library designed for interacting with HID (Human Interface Device) devices. It enables sending key presses, text input, and modifier key combinations to an HID device, such as a Raspberry Pi emulating a keyboard.
-
-This library provides constants for key codes, modifiers, media keys, and functions for sending keys, texts, and common actions like `Enter`, `Space`, and `Escape`.
+This library is just an easier way to use `/dev/hidg0` to send key presses.
 
 ## **Installation**
 
-To use the HIDPi library, ensure you have access to the HID device on your system. You can include `hidpi.py` in your project directory, or install it as a Python package if desired.
+Coming soon
+
+---
+
+## **Functions**
+
+### `send_key(*keys)`
+Sends one or more key presses to the HID device. Can accept modifier keys and regular key codes.
+
+#### Example:
+```python
+send_key(KEY_LEFT_SHIFT, KEY_A)  # Sends Shift + 'A'
+send_key(KEY_LEFT_CTRL, KEY_C)   # Sends Ctrl + 'C'
+send_key(KEY_LEFT_CTRL, KEY_A, KEY_C)   # Sends Ctrl + 'A' + 'C' (can do up to 6 keys + modifiers)
+send_key(KEY_LEFT_CTRL | KEY_LEFT_ALT, KEY_A, KEY_C)   # Sends Ctrl + Alt + 'A' + 'C'
+```
+
+### `send_text(text)`
+Sends a string of text to the HID device. The function handles both uppercase and lowercase characters, as well as special characters.
+
+#### Example:
+```python
+send_text("Hello, World!")  # Sends the text "Hello, World!"
+```
+
+### `send_enter()`
+Sends the `Enter` key press.
+
+#### Example:
+```python
+send_enter()  # Sends the Enter key
+```
+
+### `send_space()`
+Sends the `Space` key press.
+
+#### Example:
+```python
+send_space()  # Sends the Space key
+```
+
+### `send_tab()`
+Sends the `Tab` key press.
+
+#### Example:
+```python
+send_tab()  # Sends the Tab key
+```
+
+### `send_escape()`
+Sends the `Escape` key press.
+
+#### Example:
+```python
+send_escape()  # Sends the Escape key
+```
+
+---
+
+## **Example Usage**
+
+Here's an example script that sends text and media keys:
+
+```python
+from hidpi import *
+
+# Send text
+send_text("Hello, this is a test!")
+
+# Press Shift + a
+send_key(KEY_LEFT_SHIFT, KEY_A)
+
+# Press Play media key
+send_key(KEY_MEDIA_PLAY)
+
+# Send Enter key
+send_enter()
+```
 
 ---
 
@@ -124,81 +199,4 @@ KEY_MAPPINGS = {
     "'": KEY_QUOTE, ',': KEY_COMMA, '.': KEY_PERIOD, '/': KEY_SLASH, 
     '`': KEY_GRAVE, ' ': KEY_SPACE
 }
-```
-
----
-
-## **Functions**
-
-### `send_key(*keys)`
-Sends one or more key presses to the HID device. Can accept modifier keys and regular key codes.
-
-#### Example:
-```python
-send_key(KEY_LEFT_SHIFT, KEY_A)  # Sends Shift + 'A'
-send_key(KEY_LEFT_CTRL, KEY_C)   # Sends Ctrl + 'C'
-send_key(KEY_LEFT_CTRL, KEY_A, KEY_C)   # Sends Ctrl + 'A' + 'C' (can do up to 6 keys + modifiers)
-send_key(KEY_LEFT_CTRL | KEY_LEFT_ALT, KEY_A, KEY_C)   # Sends Ctrl + Alt + 'A' + 'C'
-```
-
-### `send_text(text)`
-Sends a string of text to the HID device. The function handles both uppercase and lowercase characters, as well as special characters.
-
-#### Example:
-```python
-send_text("Hello, World!")  # Sends the text "Hello, World!"
-```
-
-### `send_enter()`
-Sends the `Enter` key press.
-
-#### Example:
-```python
-send_enter()  # Sends the Enter key
-```
-
-### `send_space()`
-Sends the `Space` key press.
-
-#### Example:
-```python
-send_space()  # Sends the Space key
-```
-
-### `send_tab()`
-Sends the `Tab` key press.
-
-#### Example:
-```python
-send_tab()  # Sends the Tab key
-```
-
-### `send_escape()`
-Sends the `Escape` key press.
-
-#### Example:
-```python
-send_escape()  # Sends the Escape key
-```
-
----
-
-## **Example Usage**
-
-Here's an example script that sends text and media keys:
-
-```python
-from hidpi import *
-
-# Send text
-send_text("Hello, this is a test!")
-
-# Press Shift + a
-send_key(KEY_LEFT_SHIFT, KEY_A)
-
-# Press Play media key
-send_key(KEY_MEDIA_PLAY)
-
-# Send Enter key
-send_enter()
 ```
