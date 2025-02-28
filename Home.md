@@ -1,4 +1,4 @@
 ### Pages
-- [[Install|Install-Methods]]
+- [[Install]]
 
-- [[Library Usage|Library-Usage]]
+- [[Library Usage]]
