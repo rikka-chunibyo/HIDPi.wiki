@@ -4,7 +4,13 @@ This library is just an easier way to use `/dev/hidg0` to send key presses.
 
 ## **Installation**
 
-Coming soon
+Run this to install it globally
+```sh
+git clone https://github.com/rikka-chunibyo/HIDPi.git
+cd HIDPi/code/library
+pip3 install . --break-system-packages # it won't overwrite anything so it shouldn't do any harm
+```
+or download hidpi.py and hidpi_keys.pi individually.
 
 ---
 
