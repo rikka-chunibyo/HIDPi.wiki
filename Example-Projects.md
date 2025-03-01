@@ -1,0 +1,44 @@
+
+# Example Projects
+
+A few easy projects that may come in handy.
+
+## Keyboard Remapper
+
+A very basic keyboard remapper. This can be used to turn extra keyboards or anything that registers as a keyboard into a macropad. It allows you to remap keys, specifically to F13-F20 (and F21-F24 once that's fixed).  You can remap to other keys but I find those to be the most useful. Macros/key-combos can be added fairly easily, enjoy!
+
+```python
+import keyboard
+from hidpi import *
+
+key_map = {
+    'q': KEY_F13,
+    'w': KEY_F16,
+    'e': KEY_F17,
+    'r': KEY_F18,
+    't': KEY_F19,
+    'y': KEY_F20
+}
+
+# KEY_F14 brightness down
+# KEY_F15 brightness up
+
+def on_press(event):
+    key = event.name
+    if key in key_map:
+        send_key(0x00, key_map[key])
+        print(f"Remapped {key} -> {hex(key_map[key])}")
+        event.block()
+    else:
+        keycode = char_to_keycode(key)
+        print(f"Pressed {key}, keycode: {hex(keycode).zfill(4)}")
+        event.block()
+
+def main():
+    print("Listening for key presses... Press ESC to exit.")
+    keyboard.on_press(on_press)
+    keyboard.wait('esc')
+
+if __name__ == "__main__":
+    main()
+```
