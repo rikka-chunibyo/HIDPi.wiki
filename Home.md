@@ -4,3 +4,5 @@
 - [[Library]]
 
 - [[Manual Usage]]
+
+- [[Example Projects]]
