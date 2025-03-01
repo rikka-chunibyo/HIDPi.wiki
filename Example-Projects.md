@@ -1,8 +1,3 @@
-
-# Example Projects
-
-A few easy projects that may come in handy.
-
 ## Keyboard Remapper
 
 A very basic keyboard remapper. This can be used to turn extra keyboards or anything that registers as a keyboard into a macropad. It allows you to remap keys, specifically to F13-F20 (and F21-F24 once that's fixed).  You can remap to other keys but I find those to be the most useful. Macros/key-combos can be added fairly easily, enjoy!
