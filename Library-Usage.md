@@ -1,8 +1,8 @@
-# **HIDPi - Python HID Keyboard Library**
+# HIDPi - Python HID Keyboard Library
 
 This library is just an easier way to use `/dev/hidg0` to send key presses.
 
-## **Installation**
+## Installation
 
 Run this to install it globally
 ```sh
@@ -14,7 +14,26 @@ or download hidpi.py and hidpi_keys.py individually. They are located in [[libra
 
 ---
 
-## **Functions**
+## Example Usage
+
+Here's an example script that sends text and keys:
+
+```python
+from hidpi import *
+
+# Send text
+send_text("Hello, this is a test!")
+
+# Press Shift + a
+send_key(KEY_LEFT_SHIFT, KEY_A)
+
+# Send Enter key
+send_enter()
+```
+
+---
+
+## Functions
 
 ### `send_key(*keys)`
 Sends one or more key presses to the HID device. Can accept modifier keys and regular key codes. The limit is 6 keys and the modifier field.
@@ -69,28 +88,9 @@ send_escape()  # Sends the Escape key
 
 ---
 
-## **Example Usage**
+## Key Mappings
 
-Here's an example script that sends text and keys:
-
-```python
-from hidpi import *
-
-# Send text
-send_text("Hello, this is a test!")
-
-# Press Shift + a
-send_key(KEY_LEFT_SHIFT, KEY_A)
-
-# Send Enter key
-send_enter()
-```
-
----
-
-## **Key Mappings**
-
-### **Modifiers**
+### Modifiers
 Modifiers are special keys that modify the behavior of other keys, like Shift, Control, Alt, or GUI keys (e.g., Windows or Command key).
 
 ```plain
@@ -104,7 +104,7 @@ KEY_RIGHT_ALT = 0x40
 KEY_RIGHT_GUI = 0x80
 ```
 
-### **Alphanumeric Keys**
+### Alphanumeric Keys
 The following constants represent the alphanumeric keys:
 
 ```plain
@@ -147,7 +147,7 @@ KEY_9 = 0x26
 KEY_0 = 0x27
 ```
 
-### **Special Characters & Keys**
+### Special Characters & Keys
 The following constants represent special characters and keys:
 
 ```plain
@@ -169,7 +169,7 @@ KEY_SLASH = 0x38
 KEY_GRAVE = 0x35
 ```
 
-### **Media Keys -- PENDING FIXES**
+### Media Keys -- PENDING FIXES
 Media keys are used for controlling media playback (e.g., play/pause, volume up/down).
 
 ```plain
@@ -185,7 +185,7 @@ KEY_MEDIA_VOLUME_DOWN = 0xEA
 KEY_MEDIA_MUTE = 0xEB
 ```
 
-### **Key Mappings Dictionary**
+### Key Mappings Dictionary
 The `KEY_MAPPINGS` dictionary is a convenient way to access keycodes for common characters. It is also used in the `send_text` function.
 
 ```plain
