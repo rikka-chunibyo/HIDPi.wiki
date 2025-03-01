@@ -1,6 +1,6 @@
 # HIDPi - Python HID Keyboard Library
 
-This library is just an easier way to use `/dev/hidg0` to send key presses.
+This library is just an easier way to use `/dev/hidg0` to send key presses. If you want to do everything yourself, see [[Manual Usage]]
 
 ## Installation
 
