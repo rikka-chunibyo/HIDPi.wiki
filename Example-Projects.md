@@ -23,11 +23,9 @@ def on_press(event):
     if key in key_map:
         send_key(0x00, key_map[key])
         print(f"Remapped {key} -> {hex(key_map[key])}")
-        event.block()
     else:
         keycode = char_to_keycode(key)
         print(f"Pressed {key}, keycode: {hex(keycode).zfill(4)}")
-        event.block()
 
 def main():
     print("Listening for key presses... Press ESC to exit.")
