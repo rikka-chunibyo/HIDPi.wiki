@@ -61,6 +61,15 @@ Sends a string of text to the HID device. The function handles both uppercase an
 send_text("Hello, World!")  # Sends the text "Hello, World!"
 ```
 
+### `char_to_keycode(char)`
+Converts a character to a keycode. The result will always be lowercase.
+
+#### Example:
+```python
+print(char_to_keycode('a')) # Prints the value of `KEY_A`, which is `0x04`
+send_key(MOD_LEFT_SHIFT, char_to_keycode('a')) # Sends an uppercase A
+```
+
 ### `send_enter()`
 Sends the `Enter` key press.
 
