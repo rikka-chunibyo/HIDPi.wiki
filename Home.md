@@ -1,6 +1,6 @@
 ### Pages
 - [[Install]]
 
-- [[Library Usage]]
+- [[Library]]
 
 - [[Manual Usage]]
