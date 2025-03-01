@@ -14,8 +14,8 @@ key_map = {
     't': KEY_F19,
     'y': KEY_F20,
     'enter': KEY_1,
-    'alt gr': KEY_2
-    'ctrl': KEY_3
+    'alt gr': KEY_2, # right alt
+    'ctrl': KEY_3 # both left and right
 }
 
 # KEY_F14 brightness down
