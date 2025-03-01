@@ -42,3 +42,5 @@ def main():
 if __name__ == "__main__":
     main()
 ```
+
+You can add `sudo python3 /path/to/python/file` to the end of `/etc/profile` if you would like to have the script run at login. You can then use `sudo raspi-config` to enable auto-login by clicking `1'System Options' -> S5'Boot / Auto Login' -> B2'Console Autologin'`
