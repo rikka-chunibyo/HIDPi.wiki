@@ -6,6 +6,7 @@ This library is just an easier way to use `/dev/hidg0` to send key presses.
 
 Run this to install it globally
 ```sh
+sudo apt install git python3-pip -y
 git clone https://github.com/rikka-chunibyo/HIDPi.git
 cd HIDPi/code/library
 pip install . --break-system-packages # it won't overwrite anything so it shouldn't do any harm
