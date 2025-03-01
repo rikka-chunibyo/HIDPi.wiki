@@ -1,9 +1,9 @@
 # **Manual Examples**
 
-Since it's so basic of an implementation, the code is slightly more in-depth than your common HID libraries, but it's still really simple. Anything here requires adding keycodes yourself. [[This|https://usb.org/sites/default/files/documents/hut1_12v2.pdf#10%20Keyboard/Keypad%20Page%20(0x07)]] ([[backup|https://github.com/rikka-chunibyo/HIDPi/blob/master/assets/hut1_12v2.pdf]] page 53) table contains keycodes, but not all of them work with this. If you want as many working keycodes as possible, use the [[library|Library Usage]].
+Since it's so basic of an implementation, the code is slightly more in-depth than your common HID libraries, but it's still really simple. Anything here requires adding keycodes yourself. [[This|https://usb.org/sites/default/files/documents/hut1_12v2.pdf#10%20Keyboard/Keypad%20Page%20(0x07)]] ([[backup|https://github.com/rikka-chunibyo/HIDPi/blob/master/assets/hut1_12v2.pdf]] page 53) table contains keycodes, but not all of them work with this. If you want as many working keycodes as possible, use the [[library|Library]].
 
 > [!TIP]
-> If you're looking for a simpler way, check out [[Library Usage]]
+> If you're looking for a simpler way, check out [[Library]
 
 ## **Python**
 
