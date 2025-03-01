@@ -8,7 +8,7 @@ Run this to install it globally
 ```sh
 git clone https://github.com/rikka-chunibyo/HIDPi.git
 cd HIDPi/code/library
-pip3 install . --break-system-packages # it won't overwrite anything so it shouldn't do any harm
+pip install . --break-system-packages # it won't overwrite anything so it shouldn't do any harm
 ```
 or download hidpi.py and hidpi_keys.py individually. They are located in [[library|https://github.com/rikka-chunibyo/HIDPi/tree/master/code/library]] folder.
 
