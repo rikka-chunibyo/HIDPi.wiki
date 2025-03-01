@@ -15,6 +15,12 @@ or download `hidpi.py` and `hidpi_keys.py` individually. They are located in the
 
 ---
 
+## Key Mappings
+
+To see all of the supported keys, check out [[hidpi_keys.py|https://github.com/rikka-chunibyo/HIDPi/tree/master/code/library/hidpi_keys.py]]. Feel free to create a pull request adding more keys, an issue with the added keys, or an issue/discussion suggesting keys to add.
+
+---
+
 ## Example Usage
 
 Here's an example script that sends text and keys:
@@ -86,9 +92,3 @@ Sends the `Escape` key press.
 ```python
 send_escape()  # Sends the Escape key
 ```
-
----
-
-## Key Mappings
-
-To see all of the supported keys, check out [[hidpi_keys.py|https://github.com/rikka-chunibyo/HIDPi/tree/master/code/library/hidpi_keys.py]]. Feel free to create a pull request adding more keys, an issue with the added keys, or an issue/discussion suggesting keys to add.
