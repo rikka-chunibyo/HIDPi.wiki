@@ -1,10 +1,10 @@
-### **One-Liner**
+### One-Liner
 ```sh
 sudo apt update && sudo apt install libusb-1.0-0-dev libudev-dev -y && curl https://raw.githubusercontent.com/rikka-chunibyo/HIDPi/refs/heads/master/code/HIDPi_Setup.py -o HIDPi_Setup.py && sudo python3 HIDPi_Setup.py
 ```
 It will reboot itself, and that's all! Take a look at [[Usage]] for an example on how to use HIDPi
 
-### **Casual**
+### Casual
 ```sh
 sudo apt update
 sudo apt install libusb-1.0-0-dev libudev-dev -y
@@ -13,7 +13,7 @@ sudo python3 HIDPi_Setup.py
 ```
 It will reboot itself, and that's all! Take a look at [[Usage]] for an example on how to use HIDPi
 
-### **Troubleshooting**
+### Troubleshooting
 If `/dev/hidg0` doesn't exist, make sure to check under different numbers. If it still doesn't exist, more likely than not, something went wrong with the service, check the logs with this
 ```sh
 journalctl -xeu HIDPi
