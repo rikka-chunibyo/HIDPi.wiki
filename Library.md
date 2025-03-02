@@ -62,7 +62,7 @@ send_key(MOD_LEFT_SHIFT, char_to_keycode('a')) # Sends an uppercase A
 ```
 
 ### `test_hid()`
-Sends `abcdefghijklmnopqrstuvwxyz1234567890-=[]\\;',./\`~!@#$%^&*()_+{}|:"<>?` to confirm the HID setup is working.
+Sends every letter, number, and common symbol to confirm the HID setup is working.
 
 #### Example:
 ```python
