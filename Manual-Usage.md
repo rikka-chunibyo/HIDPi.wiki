@@ -11,15 +11,45 @@ A simple way to send HID commands, is via Python.
 
 #### Example:
 ```python
-import time
+HID_DEVICE = "/dev/hidg0"
 
+def send_key(*keys):
+    """Sends key presses, supporting 6 keys at once as well as modifiers (to use multiple modifiers separate them via pipe (|))"""
+    report = [0, 0, 0, 0, 0, 0, 0, 0]
+    
+    for i, key in enumerate(keys):
+        if isinstance(key, int):
+            report[2 + i] = key
+    
+    with open(HID_DEVICE, "rb+") as fd:
+        fd.write(bytes(report)) 
+        fd.write(bytes([0, 0, 0, 0, 0, 0, 0, 0]))
+
+KEY_A = 0x04
+KEY_ENTER = 0x28
+MOD_LEFT_CTRL = 0x01
+MOD_LEFT_ALT = 0x04
+
+send_key(0, KEY_A) # a
+send_key(0, KEY_A, KEY_B) # a + b
+send_key(MOD_LEFT_CTRL, KEY_A) # ctrl a
+send_key(MOD_LEFT_CTRL | MOD_LEFT_ALT, KEY_A) # ctrl alt a
+send_key(0, KEY_ENTER) # enter
+```
+
+Sendkey format is very simple. You can also edit the script to support sending more keys at once, take the `send_key` function from the [[library|Library]] if you want to do that.
+
+[[https://raw.githubusercontent.com/rikka-chunibyo/HIDPi/refs/heads/master/assets/sendkey.png]]
+
+A simpler `send_key` function if you are having trouble understanding the above one, is this. It simply sends the key, there's no extra features like clicking 6 keys at once.
+
+```python
 HID_DEVICE = "/dev/hidg0"
 
 def send_key(modifier, key):
     report = bytes([modifier, 0, key, 0, 0, 0, 0, 0])
     with open(HID_DEVICE, "rb+") as fd:
         fd.write(report)  # press
-        time.sleep(0.1)
         fd.write(bytes(8))  # release
 
 KEY_A = 0x04
@@ -32,10 +62,6 @@ send_key(MOD_LEFT_CTRL, KEY_A) # ctrl a
 send_key(MOD_LEFT_CTRL | MOD_LEFT_ALT, KEY_A) # ctrl alt a
 send_key(0, KEY_ENTER) # enter
 ```
-
-Sendkey format is very simple. You can also edit the script to support sending more keys at once, take the `send_key` function from the [[library|Library]] if you want to do that.
-
-[[https://raw.githubusercontent.com/rikka-chunibyo/HIDPi/refs/heads/master/assets/sendkey.png]]
 
 ## Terminal
 
