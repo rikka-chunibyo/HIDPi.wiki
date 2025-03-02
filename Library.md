@@ -12,7 +12,7 @@ git clone https://github.com/rikka-chunibyo/HIDPi.git
 cd HIDPi/code/library
 pip install . --break-system-packages # it won't overwrite anything so it shouldn't do any harm
 ```
-or download the [[library|https://github.com/rikka-chunibyo/HIDPi/tree/master/code/library]] folder.
+or download the [[hidpi|https://github.com/rikka-chunibyo/HIDPi/tree/master/code/library/hidpi]] folder.
 
 ---
 
