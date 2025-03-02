@@ -1,3 +1,4 @@
+
 # HIDPi - Python HID Keyboard Library
 
 This library is just an easier way to use `/dev/hidg0` to send key presses. If you want to do everything yourself, see [[Manual Usage]]. To test the library I find [[this|https://w3c.github.io/uievents/tools/key-event-viewer.html]] website works quite well, it supports F13-F24 which most others don't.
@@ -49,26 +50,7 @@ send_enter()
 
 ---
 
-## Functions
-
-### `send_key(*keys)`
-Sends one or more key presses to the HID device. Can accept modifier keys and regular key codes. The limit is 6 keys and the modifier field.
-
-#### Example:
-```python
-send_key(KEY_LEFT_SHIFT, KEY_A)  # Sends Shift + 'A'
-send_key(KEY_LEFT_CTRL, KEY_C)   # Sends Ctrl + 'C'
-send_key(KEY_LEFT_CTRL, KEY_A, KEY_C)   # Sends Ctrl + 'A' + 'C'
-send_key(KEY_LEFT_CTRL | KEY_LEFT_SHIFT, KEY_A, KEY_C)   # Sends Ctrl + Shift + 'A' + 'C'
-```
-
-### `send_text(text)`
-Sends a string of text to the HID device. The function handles both uppercase and lowercase characters, as well as special characters.
-
-#### Example:
-```python
-send_text("Hello, World!")  # Sends the text "Hello, World!"
-```
+## UTiLiTY FUNCTiONS
 
 ### `char_to_keycode(char)`
 Converts a character to a keycode. The result will always be lowercase.
@@ -79,7 +61,57 @@ print(char_to_keycode('a')) # Prints the value of `KEY_A`, which is `0x04`
 send_key(MOD_LEFT_SHIFT, char_to_keycode('a')) # Sends an uppercase A
 ```
 
-### `send_enter()`
+---
+
+## KEY REPORT FUNCTiONS
+
+### `send_key(*keys, delay=0.1)`
+Sends one or more key presses to the HID device. Can accept modifier keys and regular key codes. The limit is 6 keys and the modifier field.
+
+#### Example:
+```python
+send_key(KEY_LEFT_SHIFT, KEY_A)  # Sends Shift + 'A'
+send_key(KEY_LEFT_CTRL, KEY_C, delay=1)   # Holds Ctrl + 'C' for 1 second
+send_key(KEY_LEFT_CTRL, KEY_A, KEY_C)   # Sends Ctrl + 'A' + 'C'
+send_key(KEY_LEFT_CTRL | KEY_LEFT_SHIFT, KEY_A, KEY_C)   # Sends Ctrl + Shift + 'A' + 'C'
+```
+
+### `hold_key(*keys)`
+Sends one or more key presses to the HID device, but doesn't clear the report, causing the key to be held down. Can accept modifier keys and regular key codes. The limit is 6 keys and the modifier field. To hold multiple keys at once, include them in the same report.
+
+#### Example:
+```python
+hold_key(KEY_LEFT_SHIFT, KEY_A)  # Holds Shift + 'A'
+hold_key(KEY_LEFT_CTRL, KEY_C)   # Stops holding Shift + 'A' and Holds Ctrl + 'C'
+hold_key(0, KEY_A, KEY_B, KEY_C)   # Stops holding Ctrl + 'C' and Holds 'A' + 'B' + 'C'
+```
+
+### `release_keys()`
+Releases all held keys.
+
+#### Example:
+```python
+hold_key(0, KEY_ENTER)  # Holds the Enter key
+time.sleep(0.5
+release_keys() # Releases the Enter key
+```
+
+### `send_text(text, delay=0.1)`
+Sends a string of text to the HID device. The function handles both uppercase and lowercase characters, as well as special characters.
+
+#### Example:
+```python
+send_text("Hello, World!")  # Sends the text "Hello, World!"
+send_text("Hello, World!", delay=1)  # Sends the text "Hello, World!", but holds each key for 1 second
+```
+
+---
+
+## SiNGLE KEY REPORT FUNCTiONS
+
+These functions all have the `delay=0.1` parameter which changes how long in seconds the key is held for.
+
+### `send_enter(delay=0.1)`
 Sends the `Enter` key press.
 
 #### Example:
@@ -87,7 +119,7 @@ Sends the `Enter` key press.
 send_enter()  # Sends the Enter key
 ```
 
-### `send_space()`
+### `send_space(delay=0.1)`
 Sends the `Space` key press.
 
 #### Example:
@@ -95,7 +127,7 @@ Sends the `Space` key press.
 send_space()  # Sends the Space key
 ```
 
-### `send_tab()`
+### `send_tab(delay=0.1)`
 Sends the `Tab` key press.
 
 #### Example:
@@ -103,7 +135,7 @@ Sends the `Tab` key press.
 send_tab()  # Sends the Tab key
 ```
 
-### `send_escape()`
+### `send_escape(delay=0.1)`
 Sends the `Escape` key press.
 
 #### Example:
