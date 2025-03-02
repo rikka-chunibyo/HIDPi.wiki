@@ -1,7 +1,7 @@
 
 # HIDPi - Python HID Keyboard Library
 
-This library is just an easier way to use `/dev/hidg0` to send key presses. If you want to do everything yourself, see [[Manual Usage]]. To test the library I find [[this|https://w3c.github.io/uievents/tools/key-event-viewer.html]] website works quite well, it supports F13-F24 which most others don't.
+This library is just an easier way to use `/dev/hidg0` to send key presses. To test the library I find [[this|https://w3c.github.io/uievents/tools/key-event-viewer.html]] website works quite well, it supports F13-F24 which most others don't.
 
 ## Installation
 
