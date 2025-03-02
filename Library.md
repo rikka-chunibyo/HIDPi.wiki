@@ -61,6 +61,14 @@ print(char_to_keycode('a')) # Prints the value of `KEY_A`, which is `0x04`
 send_key(MOD_LEFT_SHIFT, char_to_keycode('a')) # Sends an uppercase A
 ```
 
+### `test_hid()`
+Sends `abcdefghijklmnopqrstuvwxyz1234567890-=[]\\;',./\`~!@#$%^&*()_+{}|:"<>?` to confirm the HID setup is working.
+
+#### Example:
+```python
+test_hid() # Sends abcdefghijklmnopqrstuvwxyz1234567890-=[]\\;',./\`~!@#$%^&*()_+{}|:"<>?
+```
+
 ---
 
 ## KEY REPORT FUNCTiONS
@@ -92,7 +100,7 @@ Releases all held keys.
 #### Example:
 ```python
 hold_key(0, KEY_ENTER)  # Holds the Enter key
-time.sleep(0.5
+time.sleep(0.5)
 release_keys() # Releases the Enter key
 ```
 
