@@ -18,8 +18,6 @@ or download the [[hidpi|https://github.com/rikka-chunibyo/HIDPi/tree/master/code
 
 # KEYBOARD
 
----
-
 ## Key Mappings
 
 To see all of the supported keys, check out [[keyboard_keys.py|https://github.com/rikka-chunibyo/HIDPi/tree/master/code/library//hidpi/keyboard_keys.py]]. Feel free to create a pull request adding more keys, an issue with the added keys, or an issue/discussion suggesting keys to add.
