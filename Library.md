@@ -21,6 +21,15 @@ To see all of the supported keys, check out [[hidpi_keys.py|https://github.com/r
 
 ---
 
+## Test Script
+
+This is a simple script to test the `send_key` function. It also serves to test keycodes, as not all devices are the same. Simply type in a keycode. E.g. `04` or `0x04` if you want to type `a`.
+
+```python
+from hidpi import *
+while True: send_key(0, int(input('Type a keycode: '), 16))
+```
+
 ## Example Usage
 
 Here's an example script that sends text and keys:
