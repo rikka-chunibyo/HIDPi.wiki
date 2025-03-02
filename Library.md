@@ -66,7 +66,7 @@ Sends every letter, number, and common symbol to confirm the HID setup is workin
 
 #### Example:
 ```python
-test_hid() # Sends abcdefghijklmnopqrstuvwxyz1234567890-=[]\\;',./\`~!@#$%^&*()_+{}|:"<>?
+test_hid() # Sends abcdefghijklmnopqrstuvwxyz1234567890-=[]\\;',./`~!@#$%^&*()_+{}|:"<>?
 ```
 
 ---
