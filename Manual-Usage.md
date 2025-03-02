@@ -26,6 +26,7 @@ def send_key(*keys):
         fd.write(bytes([0, 0, 0, 0, 0, 0, 0, 0]))
 
 KEY_A = 0x04
+KEY_B = 0x05
 KEY_ENTER = 0x28
 MOD_LEFT_CTRL = 0x01
 MOD_LEFT_ALT = 0x04
