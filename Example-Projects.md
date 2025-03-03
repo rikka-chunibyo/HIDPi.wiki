@@ -4,7 +4,8 @@ A very basic keyboard remapper. This can be used to turn extra keyboards or anyt
 
 ```python
 import keyboard
-from hidpi import *
+from hidpi import Keyboard
+from hidpi.keyboard_keys import *
 
 key_map = {
     'q': KEY_F13,
@@ -24,7 +25,7 @@ key_map = {
 def on_press(event):
     key = event.name
     if key in key_map:
-        send_key(0x00, key_map[key])
+        Keyboard.send_key(0x00, key_map[key])
         print(f"Remapped {key} -> {hex(key_map[key])}")
         event.block()
     else:
