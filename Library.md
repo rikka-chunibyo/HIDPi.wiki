@@ -17,4 +17,4 @@ or download the [[hidpi|https://github.com/rikka-chunibyo/HIDPi/tree/master/code
 
 ## Docs
 
-Docs are located [[here|https://rikka-chunibyo.github.io/hidpi-docs/hidpi.html]]
+Docs are located [[here|https://rikka-chunibyo.github.io/hidpi-docs/hidpi.html]].
