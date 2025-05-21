@@ -5,7 +5,8 @@ This library is just an easier way to use `/dev/hidg0` to send key presses. To t
 
 ## Installation
 
-Run this to install it globally. If you have a venv, you can remove `--break-system-packages`. If you are running python as root, you'll need to install as root as well.
+Run this to install it globally. If you have a venv, you can remove `--break-system-packages`. Install the library using whatever user you are planning on running python with.
+
 ```sh
 sudo apt install git python3-pip -y
 git clone https://github.com/rikka-chunibyo/HIDPi.git
