@@ -40,8 +40,6 @@ send_key(MOD_LEFT_CTRL | MOD_LEFT_ALT, KEY_A) # ctrl alt a
 send_key(0, KEY_ENTER) # enter
 ```
 
-Sendkey format is very simple. You can also edit the script to support sending more keys at once, take the `send_key` function from the [[library|Library]] if you want to do that.
-
 [[https://raw.githubusercontent.com/rikka-chunibyo/HIDPi/refs/heads/master/assets/sendkey.png]]
 
 A simpler `send_key` function if you are having trouble understanding the above one, is this. It simply sends the key, there's no extra features like clicking 6 keys at once.
