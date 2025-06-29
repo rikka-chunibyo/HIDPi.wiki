@@ -17,4 +17,4 @@ or download the [[hidpi|https://github.com/rikka-chunibyo/HIDPi/tree/master/code
 
 ## Docs - HIDPi Library Methods
 
-Docs are located [[here|https://rikka-chunibyo.github.io/hidpi-docs/hidpi.html]]. There's also some examples projects located in [[Example Projects]]
+Docs are located [[here|https://rikka-chunibyo.github.io/hidpi-docs/hidpi.html]]. There's also some examples projects located in [[Example Projects]].
