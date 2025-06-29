@@ -15,6 +15,6 @@ pip install . --break-system-packages # it won't overwrite anything so it should
 ```
 or download the [[hidpi|https://github.com/rikka-chunibyo/HIDPi/tree/master/code/library/hidpi]] folder.
 
-## Docs
+## Docs - HIDPi Library Methods
 
 Docs are located [[here|https://rikka-chunibyo.github.io/hidpi-docs/hidpi.html]].
