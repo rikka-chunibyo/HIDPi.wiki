@@ -1,7 +1,9 @@
 
 # HIDPi - Python HID Library for Raspberry Pi
 
-This library is just an easier way to use `/dev/hidg0` to send key presses. To test the library I find [[this|https://w3c.github.io/uievents/tools/key-event-viewer.html]] website works quite well, it supports F13-F24 which most others don't.
+This library is just an easier way to use `/dev/hidg*` to send HID reports. To test the library I find [[this|https://w3c.github.io/uievents/tools/key-event-viewer.html]] website works quite well, it supports F13-F24 which most others don't.
+
+If you would like a test script, take a look at [[test.py|https://github.com/rikka-chunibyo/HIDPi/blob/master/code/library/test.py]].
 
 ## Installation
 
