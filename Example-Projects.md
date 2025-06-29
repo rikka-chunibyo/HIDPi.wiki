@@ -1,3 +1,6 @@
+## Test Script
+If you're here just to test it, or see every method, check out [[test.py|https://github.com/rikka-chunibyo/HIDPi/blob/master/code/library/test.py]].
+
 ## Keyboard Remapper
 
 A very basic keyboard remapper. This can be used to turn extra keyboards or anything that registers as a keyboard into a macropad. It allows you to remap keys, specifically to F13-F20 (and F21-F24 once that's fixed).  You can remap to other keys but I find those to be the most useful. Macros/key-combos can be added fairly easily. Any modifier keys or generally any key that's not a character will register as `0x00`, since it's using the `char_to_keycode` function, but you can still use them. I provided some examples in the keymap on how to use them when working with the `keyboard` library.
