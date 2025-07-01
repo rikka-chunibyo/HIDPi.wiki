@@ -1,6 +1,6 @@
 ### One-Liner
 ```sh
-sudo apt update && sudo apt install libusb-1.0-0-dev libudev-dev -y && curl https://raw.githubusercontent.com/rikka-chunibyo/HIDPi/refs/heads/master/code/HIDPi_Setup.py -o HIDPi_Setup.py && sudo python3 HIDPi_Setup.py
+sudo apt update && sudo apt install libusb-1.0-0-dev libudev-dev -y && curl https://raw.githubusercontent.com/rikka-chunibyo/HIDPi/refs/heads/master/HIDPi_Setup.py -o HIDPi_Setup.py && sudo python3 HIDPi_Setup.py
 ```
 It will reboot itself, and that's all! Take a look at [[Library]].
 
@@ -8,7 +8,7 @@ It will reboot itself, and that's all! Take a look at [[Library]].
 ```sh
 sudo apt update
 sudo apt install libusb-1.0-0-dev libudev-dev -y
-curl https://raw.githubusercontent.com/rikka-chunibyo/HIDPi/refs/heads/master/code/HIDPi_Setup.py -o HIDPi_Setup.py
+curl https://raw.githubusercontent.com/rikka-chunibyo/HIDPi/refs/heads/master/HIDPi_Setup.py -o HIDPi_Setup.py
 sudo python3 HIDPi_Setup.py
 ```
 It will reboot itself, and that's all! Take a look at [[Library]].
@@ -20,24 +20,15 @@ journalctl -xeu HIDPi
 ```
 It should look something like this
 ```
-Feb 28 02:10:30 rikka python3[1914]: Creating systemd service...
-Feb 28 02:10:30 rikka python3[1914]: HIDPi service installed. It will run on next boot.
-Feb 28 02:10:30 rikka python3[1914]: Config already modified.
-Feb 28 02:10:30 rikka python3[1914]: Setting up HID gadget...
-Feb 28 02:10:30 rikka python3[1914]: Error: /bin/sh: 1: echo: echo: I/O error
-Feb 28 02:10:30 rikka python3[1914]: Error: /bin/sh: 1: echo: echo: I/O error
-Feb 28 02:10:30 rikka python3[1914]: Error: /bin/sh: 1: echo: echo: I/O error
-Feb 28 02:10:30 rikka python3[1914]: Error: cat: write error: Device or resource busy
-Feb 28 02:10:30 rikka python3[1914]: Error: ln: failed to create symbolic link '/sys/kernel/config/usb_gadget/hid_g>
-Feb 28 02:10:30 rikka python3[1914]: Error: ls: write error: Device or resource busy
-Feb 28 02:10:30 rikka python3[1914]: Creating udev rule for hidg...
-Feb 28 02:10:30 rikka python3[1914]: Udev rules reloaded.
-Feb 28 02:10:30 rikka python3[1914]: HIDPi Initialized
-Feb 28 02:10:30 rikka systemd[1]: HIDPi.service: Deactivated successfully.
-░░ Subject: Unit succeeded
-░░ Defined-By: systemd
-░░ Support: https://www.debian.org/support
-░░
-░░ The unit HIDPi.service has successfully entered the 'dead' state.
+Jul 01 02:14:47 hidpi python3[607]: Creating systemd service...
+Jul 01 02:14:47 hidpi python3[607]: HIDPi service installed. It will run on next boot
+Jul 01 02:14:47 hidpi python3[607]: Config already modified
+Jul 01 02:14:47 hidpi python3[607]: Setting up HID gadget...
+Jul 01 02:14:47 hidpi python3[607]: Found UDC device: fe980000.usb
+Jul 01 02:14:47 hidpi python3[607]: Bound gadget to UDC: fe980000.usb
+Jul 01 02:14:47 hidpi python3[607]: Creating udev rule for hidg...
+Jul 01 02:14:47 hidpi python3[607]: Udev rules reloaded
+Jul 01 02:14:47 hidpi python3[607]: HIDPi Initialized
+Jul 01 02:14:47 hidpi systemd[1]: Finished HIDPi.service - HIDPi Initialization.
 ```
-It's okay to have those errors, if anything more than that fails, and you don't know how to resolve it, create an issue with the logs. It's okay to have what is shown faling in my log to fail, I just didn't make it stop trying those on reboot, which could have some benifits like fixing itself if something corrupts or gets deleted ¯\\\_(ツ)\_/¯ All it's doing is rerunning the installer via a service on startup.
+Otherwise, if it's an error you recognize, and know how to fix, please do so and open a pull request. If you need assistance, feel free to open an issue.
