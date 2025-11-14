@@ -1,4 +1,6 @@
 ### Pages
+- [[Compatibility]]
+
 - [[Install]]
 
 - [[Library]]
