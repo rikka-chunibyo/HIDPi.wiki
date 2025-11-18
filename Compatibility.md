@@ -1,6 +1,6 @@
 ### Confirmed Devices
- - RPi 5
  - RPi 4
+ - RPi 5
 
 ### Specific Tests
 #### > Raspberry Pi 5
