@@ -1,5 +1,5 @@
 ### Confirmed Devices
- - RPi 4
+ - RPi 4B
  - RPi 5
 
 ### Specific Tests
