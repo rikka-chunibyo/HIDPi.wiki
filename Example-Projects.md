@@ -1,5 +1,5 @@
 ## Test Script
-If you're here just to test it, or see every method, check out [[test.py|https://github.com/rikka-chunibyo/HIDPi/blob/master/code/library/test.py]].
+If you're here just to test it, or see every method, check out [[test.py|https://github.com/rikka-chunibyo/HIDPi/blob/master/library/test.py]].
 
 ## Keyboard Remapper
 
